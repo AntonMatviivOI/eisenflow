@@ -1,0 +1,144 @@
+.calendar-layout {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 20px;
+}
+
+.cal-nav { display: flex; align-items: center; gap: 10px; }
+.cal-month-title { font-weight: 600; min-width: 130px; text-align: center; }
+
+.cal-legend {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; }
+.dot.closed { background: var(--success); }
+.dot.partial { background: var(--q2-accent); }
+.dot.empty { background: #cbd5e1; }
+
+.cal-weekdays,
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.cal-weekdays div {
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  padding-bottom: 6px;
+}
+
+.cal-day {
+  min-height: 74px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 6px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--bg-surface);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.cal-day:hover { border-color: var(--primary); background: #f8fafc; }
+.cal-day.other-month { opacity: 0.4; }
+.cal-day.today { border: 2px solid var(--primary); }
+.cal-day.status-closed { background: #f0fdf4; border-color: #86efac; }
+.cal-day.status-partial { background: #eff6ff; border-color: #93c5fd; }
+
+.cal-day-num { font-weight: 600; font-size: 0.85rem; }
+.cal-day-info { font-size: 0.72rem; color: var(--text-muted); }
+
+.stack-form .form-group { margin-bottom: 14px; }
+.stack-form label { display: block; font-size: 0.85rem; font-weight: 500; margin-bottom: 5px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+.batch-templates-box {
+  max-height: 180px;
+  overflow-y: auto;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.batch-tpl-item { display: flex; align-items: center; gap: 8px; font-size: 0.86rem; }
+
+.archive-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.inline-form { display: flex; gap: 8px; flex-wrap: wrap; flex: 1; }
+.inline-form input { flex: 2; min-width: 200px; }
+.inline-form select { flex: 1; min-width: 180px; }
+.archive-filters { display: flex; gap: 8px; }
+
+.table-responsive { overflow-x: auto; }
+.data-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.data-table th, .data-table td { padding: 11px 12px; border-bottom: 1px solid var(--border-color); text-align: left; }
+.data-table th { background: #f8fafc; font-weight: 600; color: var(--text-muted); }
+.text-right { text-align: right !important; }
+
+.q-badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 600; }
+.q-badge.q1 { background: var(--q1-bg); color: var(--q1-accent); }
+.q-badge.q2 { background: var(--q2-bg); color: var(--q2-accent); }
+.q-badge.q3 { background: var(--q3-bg); color: var(--q3-accent); }
+.q-badge.q4 { background: var(--q4-bg); color: var(--q4-accent); }
+
+.period-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.period-btn {
+  padding: 7px 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.period-btn.active { background: var(--primary); color: #ffffff; border-color: var(--primary); }
+
+.report-actions { display: flex; gap: 8px; }
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-shadow: var(--shadow-sm);
+}
+.kpi-label { font-size: 0.82rem; color: var(--text-muted); }
+.kpi-value { font-size: 1.55rem; font-weight: 700; color: var(--text-main); }
+.kpi-sub { font-size: 0.78rem; color: var(--success); font-weight: 500; }
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.chart-card.wide { grid-column: span 2; }
+.chart-card h3, .report-table-card h3 { font-size: 1rem; margin-bottom: 14px; }
+.chart-container { position: relative; height: 270px; width: 100%; }
