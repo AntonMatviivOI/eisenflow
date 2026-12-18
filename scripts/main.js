@@ -2,7 +2,7 @@ const AppState = {
   user: null,
   activeDate: formatDateISO(new Date()),
   calendarMonth: new Date(),
-  analyticsPeriod: "week",
+  analyticsPeriod: "day",
   charts: {
     daily: null,
     ratio: null,
