@@ -109,7 +109,6 @@ const StorageApiService = {
     return res.daysCount;
   },
 
-  // --- Архів шаблонів ---
   async getArchive() {
     return await this._request("/api/archive");
   },
