@@ -1,5 +1,5 @@
 {
-  "name": "eisenhower-flow",
+  "name": "eisen-flow",
   "version": "1.0.0",
   "description": "Інформаційна веб-система управління щоденними задачами на основі матриці Ейзенхауера",
   "main": "server/server.js",

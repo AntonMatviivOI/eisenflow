@@ -28,7 +28,7 @@ app.get("*", (req, res) => {
 async function startServer() {
   try {
     const conn = await pool.getConnection();
-    console.log("✅ Успішне підключення до бази даних MySQL (eisenhower_flow)");
+    console.log("✅ Успішне підключення до бази даних MySQL (eisen_flow)");
     conn.release();
 
     app.listen(PORT, () => {
