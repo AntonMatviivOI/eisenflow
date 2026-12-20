@@ -9,7 +9,7 @@
 
 ## Запуск проєкту
 
-1. Створіть базу даних у MySQL Workbench (скрипт створення БД `eisenhower_flow` та таблиць `users`, `matrices`, `tasks`, `task_templates`).
+1. Створіть базу даних у MySQL Workbench (schema.sql).
 2. Скопіюйте `.env.example` у `.env` та вкажіть актуальні параметри підключення до MySQL.
 3. Встановіть залежності та запустіть сервер:
    npm install
